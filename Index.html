@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Steel Ball Run</title>
+
+<style>
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  overflow: hidden;
+}
+
+/* FOND GLITCH */
+.glitch-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, red, blue, black);
+  opacity: 0.05;
+  animation: bgGlitch 0.2s infinite;
+}
+
+@keyframes bgGlitch {
+  0% { transform: translate(0); }
+  20% { transform: translate(-10px, 5px); }
+  40% { transform: translate(10px, -5px); }
+  60% { transform: translate(-5px, -10px); }
+  80% { transform: translate(5px, 10px); }
+  100% { transform: translate(0); }
+}
+
+/* TITRE */
+h1 {
+  font-size: 50px;
+  margin-top: 20px;
+  animation: glitchText 1s infinite;
+}
+
+/* TEXTE SOUS TITRE */
+.sub {
+  margin-top: 5px;
+  font-size: 14px;
+  color: gray;
+}
+
+/* GLITCH TEXTE */
+@keyframes glitchText {
+  0% { text-shadow: 3px 0 red, -3px 0 blue; }
+  50% { text-shadow: -3px 0 red, 3px 0 blue; }
+  100% { text-shadow: 3px 0 red, -3px 0 blue; }
+}
+
+/* IMAGE */
+img {
+  margin-top: 30px;
+  width: 300px;
+  animation: shake 0.3s infinite;
+}
+
+@keyframes shake {
+  0% { transform: translate(0); }
+  25% { transform: translate(3px, -3px); }
+  50% { transform: translate(-3px, 3px); }
+  75% { transform: translate(3px, 3px); }
+  100% { transform: translate(0); }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="glitch-bg"></div>
+
+<h1>STEEL BALL RUN</h1>
+
+<div class="sub">
+8Y9JPZtgKGJwC88Xg1RbsY8MysfFKZxdSAx6STTypump
+</div>
+
+<img src="https://th-i.thgim.com/public/entertainment/movies/nogs3/article70798969.ece/alternates/FREE_1200/WhatsApp%20Image%202026-03-29%20at%2010.10.47%20AM.jpeg">
+
+</body>
+</html>
